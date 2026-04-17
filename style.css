@@ -1,0 +1,319 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0A0F2A;
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Arial', sans-serif;
+    color: #EFF3FF;
+    line-height: 1.5;
+    scroll-behavior: smooth;
+}
+
+.page-wrapper {
+    background: radial-gradient(circle at 80% 20%, #0E1A3A, #050814);
+    min-height: 100vh;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1.5rem 1rem;
+    background: rgba(5, 10, 25, 0.6);
+    backdrop-filter: blur(8px);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #EFF3FF;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    color: #90CDF4;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem 2rem;
+}
+
+/* ===== CARTES (GLASS LÉGER) ===== */
+.card {
+    background: rgba(15, 25, 55, 0.5);
+    backdrop-filter: blur(8px);
+    border-radius: 1.8rem;
+    border: 1px solid rgba(80, 140, 255, 0.2);
+    padding: 2rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 25px -10px rgba(0, 0, 0, 0.4);
+    border-color: rgba(80, 140, 255, 0.4);
+}
+
+/* ===== BOUTONS ===== */
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #1E3A8A, #0F2A5C);
+    border: 1px solid #3B82F6;
+    padding: 0.7rem 1.8rem;
+    border-radius: 2.5rem;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #2563EB, #1E40AF);
+    transform: scale(1.02);
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.3);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #3B82F6;
+    margin-left: 0.5rem;
+}
+
+.btn-outline:hover {
+    background: rgba(59, 130, 246, 0.2);
+}
+
+/* ===== SECTION TITRE ===== */
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.8rem;
+    background: linear-gradient(135deg, #FFFFFF, #A5C9FF);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    letter-spacing: -0.01em;
+}
+
+/* ===== HERO ===== */
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-infos {
+    flex: 2;
+    min-width: 240px;
+}
+
+.tag {
+    background: #1E3A8A;
+    padding: 0.2rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.hero-infos h1 {
+    font-size: 2.7rem;
+    margin: 1rem 0 0.5rem;
+    line-height: 1.2;
+}
+
+.sous-titre {
+    font-size: 1.2rem;
+    color: #B9D0FF;
+    margin-bottom: 1rem;
+}
+
+.description {
+    color: #CBD5FF;
+    max-width: 550px;
+    margin-bottom: 1.5rem;
+}
+
+.hero-boutons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.hero-avatar {
+    flex: 1;
+    text-align: center;
+}
+
+.avatar-bg {
+    background: linear-gradient(145deg, #15255E, #0A1140);
+    border-radius: 50%;
+    width: 140px;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    box-shadow: 0 15px 25px -5px rgba(0,0,0,0.4);
+}
+
+.avatar-icone {
+    font-size: 3rem;
+    font-weight: bold;
+    background: #0E1A3A;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.citation {
+    margin-top: 1rem;
+    font-style: italic;
+    color: #B9D0FF;
+}
+
+/* ===== GRILLES ===== */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.8rem;
+}
+
+/* ===== BADGES ===== */
+.badge-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.badge {
+    background: rgba(59, 130, 246, 0.25);
+    padding: 0.3rem 0.9rem;
+    border-radius: 2rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    border-left: 2px solid #3B82F6;
+}
+
+/* ===== ICÔNES PROJETS ===== */
+.project-icon, .card-icon, .passion-icon {
+    font-size: 2.2rem;
+    margin-bottom: 0.8rem;
+}
+
+.note-projets {
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: #8CA3D0;
+}
+
+/* ===== PASSIONS ===== */
+.passions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.8rem;
+}
+
+/* ===== CONTACT CENTRÉ + EMAIL CLIQUABLE ===== */
+.contact-section {
+    text-align: center;
+}
+
+.contact-card {
+    max-width: 550px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-icone {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.email-copy {
+    background: rgba(59, 130, 246, 0.2);
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    border-radius: 2rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 0.8rem;
+}
+
+.email-copy:hover {
+    background: rgba(59, 130, 246, 0.4);
+    transform: scale(1.02);
+}
+
+.toast {
+    visibility: hidden;
+    min-width: 200px;
+    background: #1E3A8A;
+    color: white;
+    text-align: center;
+    border-radius: 2rem;
+    padding: 0.5rem 1rem;
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.9rem;
+    z-index: 100;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.toast.show {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #020617;
+    border-top: 1px solid #1E2A5A;
+    margin-top: 2rem;
+    font-size: 0.85rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 750px) {
+    .container {
+        padding: 1rem;
+    }
+    .hero-infos h1 {
+        font-size: 2rem;
+    }
+    .section-title {
+        font-size: 1.7rem;
+    }
+    .card {
+        padding: 1.4rem;
+    }
+    .hero-boutons .btn-outline {
+        margin-left: 0;
+    }
+}
